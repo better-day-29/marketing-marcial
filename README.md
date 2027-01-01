@@ -11,9 +11,9 @@ Theo dõi khách hàng, đơn hàng và hiệu quả quảng cáo ngay trên Win
 </p>
 
 <p align="center">
-  <a href="media/marcial.mp4"><img src="media/marcial.webp" width="100%" alt="Marketing Marcial 1.6.0 · Tổng quan, Lead &amp; Sale, Người, Đơn hàng, Quảng cáo/Báo cáo, Trợ lý AI, Cài đặt và thông báo"></a>
+  <a href="media/marcial.mp4"><img src="media/marcial.webp" width="100%" alt="Marketing Marcial · Tổng quan, Lead &amp; Sale, Người, Đơn hàng, Quảng cáo/Báo cáo, Trợ lý AI, Cài đặt và thông báo"></a>
 </p>
-<p align="center"><a href="https://github.com/better-day-29/marketing-marcial/releases/download/v1.6.0/Marketing.Marcial.Setup.1.6.0.exe"><b>Tải bản 1.6.0 cho Windows</b></a> · <a href="https://drive.google.com/file/d/1Kue1Iv_-OEeeE92qEje7OGHtaJjYzcs2/view">Google Drive</a> · <a href="media/marcial.mp4">Xem video 7 giây</a> · <a href="https://zalo.me/0392668666">Liên hệ Zalo</a></p>
+<p align="center"><a href="https://github.com/better-day-29/marketing-marcial/releases/download/v1.6.1/Marketing.Marcial.Setup.1.6.1.exe"><b>Tải bản 1.6.1 cho Windows</b></a> · <a href="https://drive.google.com/file/d/1Kue1Iv_-OEeeE92qEje7OGHtaJjYzcs2/view">Google Drive</a> · <a href="media/marcial.mp4">Xem video 7 giây</a> · <a href="https://zalo.me/0392668666">Liên hệ Zalo</a></p>
 <p align="center">Gói <strong>1 tháng</strong> và <strong>8 tháng</strong> · Chọn <strong>Ấn để nhận mã</strong> trong ứng dụng để xem giá hiện tại.</p>
 
 ---
@@ -47,7 +47,7 @@ Chọn trợ lý theo công việc, từ nghiên cứu thị trường đến vi
 <details>
 <summary>Kiểm tra bộ cài Windows</summary>
 
-Bộ cài 1.6.0 chưa ký số Windows. Windows có thể hiển thị cảnh báo nhà phát hành chưa xác định.
+Bộ cài 1.6.1 chưa ký số Windows. Windows có thể hiển thị cảnh báo nhà phát hành chưa xác định.
 
 
 </details>
