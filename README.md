@@ -1,7 +1,10 @@
 <h1 align="center">Marketing Marcial</h1>
 
-<p align="center"><b>Biết quảng cáo nào ra đơn. Biết khách nào cần chăm sóc tiếp.</b><br>
-Theo dõi khách hàng, đơn hàng và hiệu quả quảng cáo ngay trên Windows.</p>
+<p align="center"><b>Quản lý khách hàng, bán hàng và quảng cáo trên cùng một ứng dụng.</b></p>
+
+<p align="center">Phần mềm quản lý nhân sự, kinh doanh và quảng cáo tích hợp trí tuệ nhân tạo (AI).</p>
+
+<p align="center">Phù hợp với cá nhân kinh doanh, chủ cửa hàng, đội ngũ marketing và doanh nghiệp vừa và nhỏ.</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-x64-171717?style=flat-square" alt="Windows x64">
@@ -13,26 +16,33 @@ Theo dõi khách hàng, đơn hàng và hiệu quả quảng cáo ngay trên Win
 <p align="center">
   <a href="media/marcial.mp4"><img src="media/marcial.webp" width="100%" alt="Marketing Marcial · Tổng quan, Lead &amp; Sale, Người, Đơn hàng, Quảng cáo/Báo cáo, Trợ lý AI, Cài đặt và thông báo"></a>
 </p>
-<p align="center"><a href="https://github.com/better-day-29/marketing-marcial/releases/download/v1.6.1/Marketing.Marcial.Setup.1.6.1.exe"><b>Tải bản 1.6.1 cho Windows</b></a> · <a href="https://drive.google.com/file/d/1Kue1Iv_-OEeeE92qEje7OGHtaJjYzcs2/view">Google Drive</a> · <a href="media/marcial.mp4">Xem video 7 giây</a> · <a href="https://zalo.me/0392668666">Liên hệ Zalo</a></p>
+<p align="center"><a href="https://github.com/better-day-29/marketing-marcial/releases/latest"><b>Tải bản mới nhất cho Windows</b></a> · <a href="https://drive.google.com/file/d/1Kue1Iv_-OEeeE92qEje7OGHtaJjYzcs2/view">Google Drive</a> · <a href="media/marcial.mp4">Xem video 7 giây</a> · <a href="https://zalo.me/0392668666">Liên hệ Zalo</a></p>
 <p align="center">Gói <strong>1 tháng</strong> và <strong>8 tháng</strong> · Chọn <strong>Ấn để nhận mã</strong> trong ứng dụng để xem giá hiện tại.</p>
 
 ---
 
-## Hôm nay cần chăm sóc khách nào?
+## Chức năng và lợi ích
 
-Lọc khách mới, khách đã liên hệ và khách đủ điều kiện để chốt đơn. Xem người phụ trách, tỷ lệ chốt và doanh thu đã thu trong cùng khoảng thời gian. Trong Lead &amp; Sale, nối khách hàng với nhân viên và đơn hàng trên sơ đồ. Mục Lịch sử giúp tìm lại hồ sơ hoặc đơn hàng đã xóa.
+| Chức năng | Lợi ích |
+|---|---|
+| **Tổng quan** | Theo dõi doanh thu, tỷ lệ chốt đơn và tình hình kinh doanh. |
+| **Lead & Sale** | Quản lý mối quan hệ giữa khách hàng, nhân viên và đơn hàng bằng sơ đồ trực quan. |
+| **Người** | Quản lý hồ sơ khách hàng, nhân viên và lịch sử thông tin. |
+| **Đơn hàng** | Theo dõi sản phẩm, hình ảnh, giá tiền, tồn kho và trạng thái xử lý. |
+| **Quảng cáo/Báo cáo** | Kết nối với các nền tảng được hỗ trợ thông qua API, phân tích chi phí quảng cáo, doanh thu, hiệu quả chiến dịch và xuất báo cáo Excel. |
+| **Trợ lý AI** | Hỗ trợ nghiên cứu thị trường, viết nội dung, xây dựng kịch bản video, phân tích dữ liệu và thực hiện công việc trực tiếp trên CRM. |
+| **Quản lý thương hiệu** | Quản lý nhiều thương hiệu trên cùng một ứng dụng với dữ liệu được phân tách riêng biệt. |
 
 <p align="center"><img src="media/overview.png" width="100%" alt="Tỷ lệ chốt, trạng thái khách hàng và doanh thu đã thu"></p>
 
-## Ngân sách quảng cáo đang mang về bao nhiêu doanh thu?
+## Dành riêng cho chủ doanh nghiệp
 
-Đối chiếu chi phí với lượt nhấp, đơn hàng và doanh thu ghi nhận cho quảng cáo. Xem chi phí mỗi đơn và ROAS trước khi phân bổ ngân sách. Xuất báo cáo Excel để gửi cho đội ngũ.
+- **Tiết kiệm chi phí** — Hạn chế việc sử dụng nhiều phần mềm riêng lẻ và kiểm soát ngân sách quảng cáo hiệu quả hơn.
+- **Tiết kiệm thời gian** — Giảm thao tác thủ công trong quá trình quản lý, tổng hợp và phân tích dữ liệu.
+- **Nâng cao hiệu quả vận hành** — Theo dõi hoạt động của nhân viên, khách hàng, đơn hàng và quảng cáo tại một nơi.
+- **Chủ động ra quyết định** — Nắm bắt tình hình kinh doanh dựa trên số liệu thực tế với sự hỗ trợ của trí tuệ nhân tạo.
 
 <p align="center"><img src="media/reports.png" width="100%" alt="Chi tiêu và hiệu quả quảng cáo theo kỳ"></p>
-
-## Từ số liệu đến việc cần làm
-
-Chọn trợ lý theo công việc, từ nghiên cứu thị trường đến viết nội dung. Điều chỉnh vai trò của từng trợ lý, trao đổi trong các cuộc trò chuyện riêng và duyệt đề xuất trước khi AI ghi thay đổi vào CRM.
 
 <p align="center"><img src="media/assistants.png" width="100%" alt="Danh sách trợ lý và mô tả chuyên môn có thể chỉnh sửa"></p>
 
@@ -47,7 +57,6 @@ Chọn trợ lý theo công việc, từ nghiên cứu thị trường đến vi
 <details>
 <summary>Kiểm tra bộ cài Windows</summary>
 
-Bộ cài 1.6.1 chưa ký số Windows. Windows có thể hiển thị cảnh báo nhà phát hành chưa xác định.
-
+Bộ cài chưa ký số Windows. Windows có thể hiển thị cảnh báo nhà phát hành chưa xác định.
 
 </details>
