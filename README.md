@@ -6,6 +6,8 @@
 
 <p align="center">Phù hợp với cá nhân kinh doanh, chủ cửa hàng, đội ngũ marketing và doanh nghiệp vừa và nhỏ.</p>
 
+<p align="center">Được viết hoàn toàn bằng Rust, siêu nhẹ chỉ 29MB.</p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-x64-171717?style=flat-square" alt="Windows x64">
   <img src="https://img.shields.io/badge/CRM-Tiếng_Việt-171717?style=flat-square" alt="Giao diện tiếng Việt">
